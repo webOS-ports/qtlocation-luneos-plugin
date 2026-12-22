@@ -4,5 +4,5 @@
     "Position": true,
     "Satellite": false,
     "Monitor" : false,
-    "Priority": 1000
+    "Priority": 2000
 }
